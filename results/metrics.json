@@ -4,76 +4,76 @@
     "lr": 0.5,
     "epochs": 1000
   },
-  "n_total": 1059,
-  "n_unique": 83,
-  "n_dup": 976,
-  "n_train": 847,
-  "n_test": 212,
-  "test_seen_in_train": 0.9716981132075472,
-  "train_loss": 0.0353858545802203,
-  "train_accuracy": 0.9858323494687131,
-  "cv_f1": 0.8044771269220927,
-  "cv_f1_std": 0.09616100663536548,
+  "n_total": 383,
+  "n_unique": 383,
+  "n_dup": 0,
+  "n_train": 306,
+  "n_test": 77,
+  "test_seen_in_train": 0.0,
+  "train_loss": 0.1157992384069867,
+  "train_accuracy": 0.9607843137254902,
+  "cv_f1": 0.9255970715543607,
+  "cv_f1_std": 0.036345329690415866,
   "test": {
-    "accuracy": 0.9669811320754716,
-    "precision": 0.9715447154471545,
-    "recall": 0.9569083447332422,
-    "f1": 0.9623553531741598
+    "accuracy": 0.961038961038961,
+    "precision": 0.9595332204027857,
+    "recall": 0.9563492063492062,
+    "f1": 0.9577221832540982
   },
   "test_weighted": {
-    "precision": 0.9697998159226875,
-    "recall": 0.9669811320754716,
-    "f1": 0.9668189951830464
+    "precision": 0.9608678541484866,
+    "recall": 0.961038961038961,
+    "f1": 0.9607243820009777
   },
   "confusion_matrix": [
     [
-      85,
+      22,
       1,
-      0
+      1
     ],
     [
       0,
-      75,
+      32,
       0
     ],
     [
+      1,
       0,
-      6,
-      45
+      20
     ]
   ],
-  "classification_report": "              precision    recall  f1-score   support\n\n         Low     1.0000    0.9884    0.9942        86\n      Medium     0.9146    1.0000    0.9554        75\n        High     1.0000    0.8824    0.9375        51\n\n    accuracy                         0.9670       212\n   macro avg     0.9715    0.9569    0.9624       212\nweighted avg     0.9698    0.9670    0.9668       212\n",
+  "classification_report": "              precision    recall  f1-score   support\n\n         Low     0.9565    0.9167    0.9362        24\n      Medium     0.9697    1.0000    0.9846        32\n        High     0.9524    0.9524    0.9524        21\n\n    accuracy                         0.9610        77\n   macro avg     0.9595    0.9563    0.9577        77\nweighted avg     0.9609    0.9610    0.9607        77\n",
   "group_cv": {
-    "accuracy": 0.6857412653446648,
-    "precision": 0.6934007191321325,
-    "recall": 0.7040643282371223,
-    "f1": 0.6824501596521785
+    "accuracy": 0.9456919060052218,
+    "precision": 0.944725259445055,
+    "recall": 0.9444940511957698,
+    "f1": 0.9434321752512821
   },
   "group_cv_std": {
-    "accuracy": 0.015521965443593503,
-    "precision": 0.01141825764574464,
-    "recall": 0.01469972967479486,
-    "f1": 0.01319048807484421
+    "accuracy": 0.006758318070780553,
+    "precision": 0.007295123595112919,
+    "recall": 0.007884820539908542,
+    "f1": 0.007516256170874228
   },
   "confusion_matrix_group": [
     [
-      1159,
-      395,
-      591
+      543,
+      19,
+      38
     ],
     [
-      159,
-      1458,
-      253
+      1,
+      757,
+      27
     ],
     [
-      188,
-      78,
-      1014
+      6,
+      13,
+      511
     ]
   ],
-  "majority_baseline": 0.40509702226593935,
-  "knn1_split_accuracy": 0.9858490566037735,
-  "hardest_class": "Low",
+  "majority_baseline": 0.4099111414900888,
+  "knn1_split_accuracy": 0.948051948051948,
+  "hardest_class": "High",
   "easiest_class": "Medium"
 }
