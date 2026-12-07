@@ -712,8 +712,8 @@ def page_info_dataset() -> None:
 
     render_page_header(
         "Informasi Dataset Susu Segar",
-        "Milk Quality Prediction - Kaggle (cpluzshrijayan), milknew.csv",
-        f"Sumber: milknew.csv • {int(df.isna().sum().sum())} Missing Value",
+        "Milk Quality Prediction - Kaggle (cpluzshrijayan), milknew_augmented.csv",
+        f"Sumber: milknew_augmented.csv • {int(df.isna().sum().sum())} Missing Value",
         dot_color="blue",
     )
 

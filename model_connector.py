@@ -86,17 +86,17 @@ def load_evaluation_data() -> dict:
 def load_dataset_df() -> pd.DataFrame:
     """Memuat DataFrame dataset mutu susu dengan 8 kolom bersih (7 fitur + Grade).
 
-    Sumber file asli yang harus dibaca:
-    - `data/milknew.csv` (perhatikan: kolom asli `Temprature` di-rename ke `Temperature`
-      dan spasi ekstra pada nama kolom `Fat ` dibersihkan dengan `.str.strip()`).
+    Sumber file yang dibaca:
+    - `data/milknew_augmented.csv` (kolom `is_synthetic` dihapus agar tidak ditampilkan).
 
     Returns:
         DataFrame dengan 8 kolom:
         `pH`, `Temperature`, `Taste`, `Odor`, `Fat`, `Turbidity`, `Colour`, `Grade`.
     """
-    csv_path = BASE_DIR / "data" / "milknew.csv"
+    csv_path = BASE_DIR / "data" / "milknew_augmented.csv"
     df = pd.read_csv(csv_path)
     df.columns = df.columns.str.strip()
     df = df.rename(columns={"Temprature": "Temperature"})
+    df = df.drop(columns=["is_synthetic"], errors="ignore")
     df["Grade"] = df["Grade"].str.strip().str.lower()
     return df
